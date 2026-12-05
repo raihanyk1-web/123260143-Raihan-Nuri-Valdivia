@@ -1,16 +1,16 @@
-Halo, saya [Nama Lengkap / Nama Panggilan]
+Halo, saya Raihan Nuri Ahmad Wahib
 
-Terima kasih sudah mampir ke halaman ini. Saya adalah seorang [Profesi / Status, misal: Mahasiswa / Web Developer / Desainer] yang saat ini tinggal di [Kota/Daerah Anda].
+Terima kasih sudah mampir ke halaman ini. Saya adalah seorang Mahasiswa  yang saat ini tinggal di Yogyakarta.
 
 Sehari-hari saya banyak menghabiskan waktu untuk mengerjakan proyek kreatif dan terus belajar hal-hal baru di bidang yang saya minati.
 
 Tentang Saya
 
-Saat ini saya sedang fokus mendalami [Bidang atau keahlian yang sedang dipelajari].
+Saat ini saya sedang fokus mendalami Informatika.
 
-Kesibukan utama saya saat ini adalah di [Nama Perusahaan / Kampus / Komunitas].
+Kesibukan utama saya saat ini adalah di Kampus.
 
-Target terdekat saya tahun ini adalah [Target atau pencapaian yang ingin diraih].
+Target terdekat saya tahun ini adalah bisa coding dengan lancar.
 
 Sedikit catatan pribadi: [Tulis satu kebiasaan atau hal unik tentang diri Anda, misal: Saya lebih produktif bekerja di malam hari sambil mendengarkan musik].
 
