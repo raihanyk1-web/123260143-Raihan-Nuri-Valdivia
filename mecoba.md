@@ -12,7 +12,7 @@ Kesibukan utama saya saat ini adalah di Kampus.
 
 Target terdekat saya tahun ini adalah bisa coding dengan lancar.
 
-Sedikit catatan pribadi: [Tulis satu kebiasaan atau hal unik tentang diri Anda, misal: Saya lebih produktif bekerja di malam hari sambil mendengarkan musik].
+Sedikit catatan pribadi: Suka olahraga
 
 Hobi dan Minat
 
